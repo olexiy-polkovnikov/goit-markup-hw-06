@@ -1,0 +1,39 @@
+.features {}
+
+.features-title {}
+
+.features-list {
+  display: flex;
+  gap: 24px;
+}
+
+.features-item {
+  flex-basis: 264px;
+}
+
+.fearutes-wrapper {
+  border: 1px solid #8e8f99;
+  border-radius: 4px;
+  color: #f4f4fd;
+  margin-bottom: 8px;
+  background-color: #f4f4fd;
+  height: 112px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.features-icon {
+  color: #2E2F42;
+
+}
+
+.features-subtitle {
+  margin-bottom: 8px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #2e2f42;
+}
+
+.features-disc {}
