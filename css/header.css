@@ -11,14 +11,8 @@
 .header .container {
   display: flex;
   align-items: center;
-
 }
 
-@media only screen and (max-width: 767.98px) {
-  .header .container {
-    padding: 16px;
-  }
-}
 
 
 .header-link {
@@ -35,35 +29,10 @@
 
 @media only screen and (max-width: 767.98px) {
   .header-link {
-    padding: 0;
+    padding: 16px 0;
   }
 }
 
-.mobile-menu-btn {
-  background-color: transparent;
-  border: none;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-}
-
-@media only screen and (max-width: 767.98px) {
-  .mobile-menu-btn {
-    margin-left: auto;
-  }
-}
-
-@media only screen and (min-width: 768px) {
-  .mobile-menu-btn {
-    display: none;
-  }
-}
-
-
-.mobile-menu-btn-icon {
-  color: #2e2f42;
-}
 
 .header-nav {
   margin-left: 120px;
@@ -76,7 +45,7 @@
   }
 }
 
-@media only screen and (min-width: 480px) {
+@media only screen and (min-width: 1158px) {
   .header-nav {
     margin-left: 76px;
 

@@ -80,9 +80,16 @@
   margin: 0 auto;
 }
 
+@media only screen and (min-width: 768px) {
+  .footer-socials {
+    margin: 0 24px 0 0;
+  }
+}
+
+
 @media only screen and (min-width: 1158px) {
   .footer-socials {
-    margin: 0 0 16px 0;
+    margin: 0;
 
   }
 }

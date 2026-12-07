@@ -27,6 +27,13 @@
 
 .features-item {}
 
+@media only screen and (min-width: 768px) {
+  .features-item {
+    flex-basis: 356px;
+  }
+}
+
+
 @media only screen and (min-width: 1158px) {
   .features-item {
     flex-basis: 264px;
@@ -84,4 +91,11 @@
 
 .features-disc {
   max-width: 356px;
+  font-weight: 500;
+}
+
+@media only screen and (min-width: 1158px) {
+  .features-disc {
+    font-weight: 400;
+  }
 }
