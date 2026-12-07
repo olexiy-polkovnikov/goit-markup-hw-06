@@ -167,16 +167,23 @@
 }
 
 .modal-form-comment {
-    width: 360px;
+    width: 256px;
     height: 138px;
     margin-bottom: 16px;
 }
+
+@media only screen and (min-width: 768px) {
+    .modal-form-comment {
+        width: 360px;
+    }
+}
+
 
 .modal-form-textarea {
     border: 1px solid rgba(46, 47, 66, 0.4);
     border-radius: 4px;
     padding: 8px 16px;
-    width: 256px;
+    width: 100%;
     height: 120px;
     resize: none;
 
@@ -191,11 +198,6 @@
     transition-property: border-color;
 }
 
-@media only screen and (min-width: 768px) {
-    .modal-form-textarea {
-        width: 360px;
-    }
-}
 
 .modal-form-textarea:focus {
     border-color: #4d5ae5;
@@ -254,7 +256,6 @@
 
 .modal-checkbox:checked+.modal-form-policy .modal-form-checkbox {
     background-color: #404bbf;
-
 }
 
 .modal-checkbox:checked+.modal-form-policy .modal-form-checkbox-icon {
@@ -267,9 +268,7 @@
     }
 }
 
-
 .modal-form-agreement-accent {
-
     text-decoration: underline;
     text-decoration-skip-ink: none;
     color: #4d5ae5;

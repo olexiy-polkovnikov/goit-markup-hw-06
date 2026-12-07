@@ -81,6 +81,7 @@
     font-weight: 700;
     font-size: 36px;
     line-height: 1.11;
+    letter-spacing: 0.02em;
     color: #2e2f42;
 }
 
@@ -112,11 +113,10 @@
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
+    letter-spacing: 0.02em;
 }
 
-.mobile-menu-socials {
-    margin: 0 auto;
-}
+.mobile-menu-socials {}
 
 .mobile-menu-socials-title {
     font-family: "Roboto", sans-serif;
@@ -128,7 +128,7 @@
 
 .mobile-menu-socials-list {
     display: flex;
-    gap: 16px;
+    gap: 40px;
 }
 
 .mobile-menu-socials-item {
