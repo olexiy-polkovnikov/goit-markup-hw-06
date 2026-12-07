@@ -1,24 +1,61 @@
 .footer {
   background-color: #2e2f42;
-  padding: 100px 0;
-
-
-
+  padding: 96px 0;
 }
+
+@media only screen and (min-width: 1158px) {
+  .footer {
+    padding: 100px 0;
+  }
+}
+
 
 .footer .container {
   display: flex;
+  flex-direction: column;
+  gap: 72px;
 }
+
+@media only screen and (min-width: 768px) {
+  .footer .container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0 108px;
+    column-gap: 24px;
+  }
+}
+
+@media only screen and (min-width: 1158px) {
+  .footer .container {
+    padding: 0 15px;
+  }
+}
+
 
 .footer-wrapper {
-  max-width: 264px;
-  margin-right: 120px;
-
+  max-width: 288px;
+  display: flex;
+  flex-direction: column;
 }
+
+@media only screen and (min-width: 768px) {
+  .footer-wrapper {
+    max-width: 264px;
+
+  }
+}
+
+@media only screen and (min-width: 1158px) {
+  .footer-wrapper {
+    margin-right: 120px;
+
+  }
+}
+
 
 .footer-link {
   display: inline-block;
-  margin-bottom: 16px;
+  margin: 0 auto 16px;
   font-family: "Raleway", sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -28,20 +65,44 @@
   color: #f4f4fd;
 }
 
+@media only screen and (min-width: 768px) {
+  .footer-link {
+    margin: 0 0 16px;
+  }
+}
+
+
 .footer-text {
   color: #f4f4fd;
 }
 
 .footer-socials {
-  margin-right: 83px;
+  margin: 0 auto;
 }
+
+@media only screen and (min-width: 1158px) {
+  .footer-socials {
+    margin: 0 0 16px 0;
+
+  }
+}
+
+
 
 .footer-socials-title {
   font-family: "Roboto", sans-serif;
   font-weight: 500;
   color: #fff;
   margin-bottom: 16px;
+  text-align: center;
 }
+
+@media only screen and (min-width: 768px) {
+  .footer-socials-title {
+    text-align: left;
+  }
+}
+
 
 .footer-socials-list {
   display: flex;
@@ -75,8 +136,21 @@
 }
 
 .footer-subcribe {
-  margin-left: auto
+  text-align: center;
 }
+
+@media only screen and (min-width: 768px) {
+  .footer-subcribe {
+    text-align: left;
+  }
+}
+
+@media only screen and (min-width: 1158px) {
+  .footer-subcribe {
+    margin-left: auto
+  }
+}
+
 
 .footer-subscribe-title {
   font-weight: 500;
@@ -123,7 +197,7 @@
   border: 1px solid #fff;
   border-radius: 4px;
   padding: 8px 16px;
-  width: 264px;
+  width: 100%;
   height: 40px;
   background-color: transparent;
   outline: transparent;
@@ -135,8 +209,17 @@
 
   transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
   transition-property: border-color;
-
 }
+
+
+@media only screen and (min-width: 768px) {
+  .footer-form-input {
+    width: 264px;
+  }
+}
+
+
+
 
 .footer-form-input::placeholder {
   font-size: 12px;
@@ -151,5 +234,14 @@
 
 .footer-form-container {
   display: flex;
-  gap: 24px;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media only screen and (min-width: 768px) {
+  .footer-form-container {
+    flex-direction: row;
+    gap: 24px;
+
+  }
 }

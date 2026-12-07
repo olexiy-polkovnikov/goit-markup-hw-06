@@ -6,9 +6,24 @@
 
 .portfolio-list {
   display: flex;
+  flex-direction: column;
   flex-wrap: wrap;
-  gap: 24px;
   row-gap: 48px;
+  justify-content: center;
+}
+
+@media only screen and (min-width: 768px) {
+  .portfolio-list {
+    flex-direction: row;
+    column-gap: 24px;
+    row-gap: 72px;
+  }
+}
+
+@media only screen and (min-width: 1158px) {
+  .portfolio-list {
+    row-gap: 48px;
+  }
 }
 
 .portfolio-item {
@@ -27,12 +42,21 @@
   display: block;
 }
 
+@media only screen and (min-width: 768px) {
+  .portfolio-list-img {
+    width: 356px;
+  }
+}
+
+@media only screen and (min-width: 1158px) {
+  .portfolio-list-img {
+    width: 360px
+  }
+}
+
 .portfolio-overlay-wrapper {
   position: relative;
   overflow: hidden;
-
-
-
 }
 
 

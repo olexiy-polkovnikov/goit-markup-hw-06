@@ -25,6 +25,10 @@ ol {
   padding: 0;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
 
 a {
   text-decoration: none;
@@ -36,14 +40,36 @@ address {
 }
 
 .container {
-  max-width: 1158px;
-  padding: 0 15px;
+  min-width: 320px;
+  max-width: 320px;
+  padding: 0 16px;
   margin: 0 auto;
+}
+
+@media only screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media only screen and (min-width: 1158px) {
+  .container {
+    max-width: 1158px;
+    padding: 0 15px;
+  }
+}
+
+
+.hide {
+  display: none;
 }
 
 /* Button */
 button {
   cursor: pointer;
+  /* Check this latter if paddings and margins of a button affetcs the rest */
+  padding: 0;
+  margin: 0;
 
 }
 
@@ -61,6 +87,7 @@ button {
   background-color: #4d5ae5;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   max-width: 169px;
+  height: 56px;
   margin: 0 auto;
   border: none;
 
@@ -92,7 +119,13 @@ button {
 }
 
 .section {
-  padding: 120px 0;
+  padding: 96px 0;
+}
+
+@media only screen and (min-width: 1158px) {
+  .section {
+    padding: 120px 0;
+  }
 }
 
 .section-title {
